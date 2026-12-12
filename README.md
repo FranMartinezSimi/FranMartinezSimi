@@ -1,31 +1,30 @@
-  👋 Hi there! I'm Francisco Martínez, a fullstack developer passionate about building robust, scalable, and secure solutions. 🚀
-<div align="center">
+### Francisco Martinez
 
-My favorite programing technologies
+Senior backend & systems engineer based in Chile. I care about low-level fundamentals, lean software, and tools that respect the user's hardware.
 
+---
 
-![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge) ![TypeScript Badge](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge) ![React Badge](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=for-the-badge) ![NestJS Badge](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=fff&style=for-the-badge) ![Go Badge](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff&style=for-the-badge) ![Python Badge](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge) ![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff&style=for-the-badge) ![MongoDB Badge](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff&style=for-the-badge)
+#### Currently building
 
-👷‍♂️ I'm currently building
+- **[Runa](https://github.com/FranMartinezSimi/runaPy)** — Lightweight (~7 MiB), local-first desktop workbench for **Python**, **DuckDB SQL**, and **Markdown + LaTeX**. Built with **Tauri v2 (Rust)**, **CodeMirror 6**, and an isolated **Python + DuckDB** worker over Unix Domain Sockets / loopback TCP (`uv`-managed environments, zero Electron, zero Jupyter).
 
-[![Website shields.io](https://img.shields.io/website-up-down-green-red/http/shields.io.svg)](https://sealdrop.xyz/)
+---
 
-</div>
-🔧 Skills:
+#### Core focus
 
-- Designing and developing efficient backend architectures.
-- Integrating with external systems and APIs.
-- Optimizing databases and queries.
-- Building SaaS systems and payment solutions.
+- **Backend & distributed systems:** API design, high-throughput services, third-party integrations, and payment/SaaS architectures.
+- **Systems & developer tooling:** Rust process supervision, IPC protocols, native desktop apps, and local-first workflows.
+- **Data & databases:** PostgreSQL query optimization, DuckDB analytical pipelines, and MongoDB.
 
-📚 I'm always learning and exploring new technologies to enhance my skills and deliver innovative solutions.
+#### Stack
 
-✨ Featured Projects:
+- **Languages:** Rust · Go · Python · TypeScript · SQL
+- **Backend & Data:** NestJS · Node.js · DuckDB · PostgreSQL · MongoDB
+- **Desktop & Frontend:** Tauri v2 · React · CodeMirror 6 · macOS / Linux / Windows
 
-- Development of SaaS-based gift card systems with multiple integrations.
-- Contributions to tools for startups and enterprise solutions.
+---
 
-🤝 Let's connect! I'm open to exciting projects and always ready to tackle backend challenges.
+#### Connect
 
-📫 Feel free to reach out via GitHub or email me at <juanfmartinezsimi@outlook.com>.
-
+- **Blog:** [anariak.dev](https://anariak.dev/)
+- **Email:** `juanfmartinezsimi@outlook.com`
