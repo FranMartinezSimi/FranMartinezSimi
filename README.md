@@ -7,6 +7,7 @@ Senior backend & systems engineer based in Chile. I care about low-level fundame
 #### Currently building
 
 - **[Runa](https://github.com/FranMartinezSimi/runaPy)** — Lightweight (~7 MiB), local-first desktop workbench for **Python**, **DuckDB SQL**, and **Markdown + LaTeX**. Built with **Tauri v2 (Rust)**, **CodeMirror 6**, and an isolated **Python + DuckDB** worker over Unix Domain Sockets / loopback TCP (`uv`-managed environments, zero Electron, zero Jupyter).
+- **[Locus](https://github.com/FranMartinezSimi/locus)** - A quiet, local-first macOS & web infinite whiteboard where raw data, live math (KaTeX), vector plots, and smart ink meet — built with Tauri v2, Rust, SQLite & TypeScript.
 
 ---
 
